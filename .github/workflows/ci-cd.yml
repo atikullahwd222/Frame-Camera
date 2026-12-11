@@ -80,5 +80,5 @@ jobs:
         env:
           HOST: ${{ secrets.DEPLOY_HOST }}
         run: |
-          git push --force "ssh://root@$HOST/root/projects/Frame-Camera" "$GITHUB_SHA:refs/heads/main"
+          git push --force "ssh://root@$HOST/srv/frame-camera/repo.git" "$GITHUB_SHA:refs/heads/main"
           ssh "root@$HOST" "deploy $GITHUB_SHA"
